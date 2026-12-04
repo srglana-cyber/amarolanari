@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "unidade de saude",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"fid":411540,"code_cnes":"7653573","code_muni":3119401.0,"code_state":31.0,"abbrev_state":"MG","name_state":"Minas Gerais","code_region":3.0,"name_region":"Sudeste","date_update":"20230330","year_update":"2023","co_unidade":"3119407653573","nu_cnpj_mantenedora":null,"no_razao_social":"LABORATORIO SAO SEBASTIAO LTDA EPP","no_fantasia":"LABORATORIO SAO SEBASTIAO LTDA","co_natureza_organizacao":null,"ds_natureza_organizacao":"","tp_gestao":"M","co_nivel_hierarquia":null,"ds_nivel_hierarquia":"","co_esfera_administrativa":null,"ds_esfera_administrativa":"","co_atividade":4,"tp_unidade":39,"co_cep":35171327,"no_logradouro":"FORTALEZA","nu_endereco":"104","no_bairro":"AMARO LANARI","nu_telefone":"31 38483262","co_turno_atendimento":3,"ds_turno_atendimento":"ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE","nu_cnpj":21228432000396.0,"no_email":"lidia.tatiany@gmail.com","co_natureza_jur":2062,"st_centro_cirurgico":0.0,"st_centro_obstetrico":0.0,"st_centro_neonatal":0.0,"st_atend_hospitalar":0.0,"st_servico_apoio":0.0,"st_atend_ambulatorial":0.0,"co_motivo_desab":null,"co_ambulatorial_sus":"SIM","empty_geo":null},"geometry":{"type":"Point","coordinates":[-42.5772667,-19.5259971]}}
+]
+}
